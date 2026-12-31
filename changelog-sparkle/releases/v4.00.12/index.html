@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dock Exposé 4.00.12 release notes</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <p class="back"><a href="/changelog-sparkle">&larr; Changelog</a></p>
+    <h1>Dock Exposé 4.00.12 release notes</h1>
+    <p>Changes since <code>v4.00.11</code>:</p>
+    <ul>
+        <li>(mission control) apps showing on all spaces (controls bounds/title frame are wrong) (Fix All Spaces Mission Control tiles to use visible tile bounds)</li>
+        <li>only mark non-hidden apps only (drop the hidden badge)</li>
+        <li>bottom bar now highlights immediately on hover, even during the initial one-second flash.</li>
+        <li>reduce magnification badges from 12 pt to 8 pt</li>
+        <li>Make Dock hidden-app workaround opt-in and prevent overlay recreation flicker</li>
+        <li>Use shared Dock hidden-app overlay with magnification badges</li>
+        <li>Restore hidden app Dock indicators on macOS 27.2+</li>
+        <li>on macOS &lt; 27 `-removeItemWithTitle:` forwards NSNotFound (-1) to `-removeItemAtIndex:`, which trips NSMenu&#x27;s `index &gt;= 0` assertion and kills Preferences before its window ever appears (seen on 26.7.3).</li>
+        <li>ignore com.apple.RemoteDesktopAgent</li>
+        <li>Rebuild pressed-icon dim on the active space</li>
+        <li>fix rare crash getting cgwindowid from app focusedwindow</li>
+        <li>bump version</li>
+        <li>Refresh space titles after touch reordering</li>
+    </ul>
+  </main>
+</body>
+</html>

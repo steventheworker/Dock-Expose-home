@@ -32,8 +32,8 @@
         <h4>
           download link:
           <a style="word-break: break-all;"
-            href="https://github.com/steventheworker/Dock-Expose-home/releases/download/v4.00.11/Dock-Expose-4.00.11.zip"
-            >https://github.com/steventheworker/Dock-Expose-home/releases/download/v4.00.11/Dock-Expose-4.00.11.zip</a
+            href="https://github.com/steventheworker/Dock-Expose-home/releases/download/v4.00.12/Dock-Expose-4.00.12.zip"
+            >https://github.com/steventheworker/Dock-Expose-home/releases/download/v4.00.12/Dock-Expose-4.00.12.zip</a
           >
         </h4>
         <h1 id="introduction" style="margin-top: 1em">Introduction</h1>
@@ -43,7 +43,7 @@
           <p class="seo-text">Introducing Dock Expose, an app that gives a preview of your open applications. Dock Expose opens Apple's expose view in mission control. It does so automatically whenever you put your mouse under an application's dock's icon.</p>
         </p>
         <section class="release-info">
-          <h2>Dock Exposé 4.00.11</h2>
+          <h2>Dock Exposé 4.00.12</h2>
           <ul>
             <li>Rebuilt for modern macOS, with accumulated bug fixes.</li>
             <li>Close windows or hold Option to minimize them from Mission Control and App Exposé.</li>
@@ -65,6 +65,25 @@
       </header>
         <ul class="changelog youtubePreviewMode">
         <h4>Version Control / Changelog:</h4>
+          <li>
+            <ul>
+              <span>4.00.12 release</span>
+              <h7><a href="https://dockexpose.netlify.app/changelog-sparkle/releases/v4.00.12/">v4.00.12</a></h7>
+              <li>(mission control) apps showing on all spaces (controls bounds/title frame are wrong) (Fix All Spaces Mission Control tiles to use visible tile bounds)</li>
+              <li>only mark non-hidden apps only (drop the hidden badge)</li>
+              <li>bottom bar now highlights immediately on hover, even during the initial one-second flash.</li>
+              <li>reduce magnification badges from 12 pt to 8 pt</li>
+              <li>Make Dock hidden-app workaround opt-in and prevent overlay recreation flicker</li>
+              <li>Use shared Dock hidden-app overlay with magnification badges</li>
+              <li>Restore hidden app Dock indicators on macOS 27.2+</li>
+              <li>on macOS &lt; 27 `-removeItemWithTitle:` forwards NSNotFound (-1) to `-removeItemAtIndex:`, which trips NSMenu's `index &gt;= 0` assertion and kills Preferences before its window ever appears (seen on 26.7.3).</li>
+              <li>ignore com.apple.RemoteDesktopAgent</li>
+              <li>Rebuild pressed-icon dim on the active space</li>
+              <li>fix rare crash getting cgwindowid from app focusedwindow</li>
+              <li>bump version</li>
+              <li>Refresh space titles after touch reordering</li>
+            </ul>
+          </li>
           <li>
             <ul>
               <span>4.00.11 release</span>

@@ -4,6 +4,18 @@
       <title>Dock Exposé</title>
       <language>en</language>
       <item>
+         <title>Version 4.00.12</title>
+         <pubDate>Wed, 30 Dec 2026 20:53:09 -0800</pubDate>
+         <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+         <sparkle:releaseNotesLink>https://dockexpose.netlify.app/changelog-sparkle/releases/v4.00.12/</sparkle:releaseNotesLink>
+         <enclosure
+            url="https://github.com/steventheworker/Dock-Expose-home/releases/download/v4.00.12/Dock-Expose-4.00.12.zip"
+            sparkle:version="40012"
+            sparkle:shortVersionString="4.00.12"
+            sparkle:edSignature="uJnwYon1k7M+LY27CpiP0QXWL3xcQFHmep2rftp+CqPACWkq4FxuA1rQ0qB/dT4nJw7g6ySo+3dNZOJ4fxTNAg==" length="1236312"
+            type="application/octet-stream"/>
+      </item>
+      <item>
          <title>Version 4.00.11</title>
          <pubDate>Thu, 19 Nov 2026 20:34:42 -0800</pubDate>
          <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
