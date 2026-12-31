@@ -4,6 +4,10 @@ This is the public website and release repository for Dock Exposé.
 
 Dock Exposé is a macOS app that lets you preview apps and folders on the dock via click or hover, prevents space swooshing, and restores the bottom bar for app exposé after Golden Gate (macOS 27) stopped showing it, leaving users without a familiar way to view recent items and minimized windows for an app. It also provides extras like:
 
+- Editable space titles
+- Space shortcuts switch with less or no wait, compared to the native keyboard shortcuts you can set in System Preferences:
+  - macOS 26: instant, except when Mission Control is open
+  - macOS 27+: equal to native for space 1 and the last space you used on a screen; slightly quicker than native for all other spaces in between on that screen
 - Edit recent items directly in app exposé or force the bottom-bar to show outside it (Fn+R)
 - ⌘+click to cycle windows, ⇧+click to make a new window
 - adds close/minimize buttons to Mission Control / App Exposé
